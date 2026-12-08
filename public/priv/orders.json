@@ -1,0 +1,22 @@
+[
+  {
+    "id":1746686950794,
+    "name":"Leandros Überdossis",
+    "products":[{
+      "product":"GAZZBAR Blue Razz Ice",
+      "price":25}],
+    "email":"Spital@biel-lyss.ch",
+    "phone":"114","paid":true},
+  {
+    "id":1747667407098,
+    "name":"walid ",
+    "products":
+    [{
+      "product": "GAZZBAR Tropical Rainbow Blast",
+      "price":25
+    }],
+    "email":"essiniwalid@gmail.com",
+    "phone":"0779293204",
+    "paid":false
+  }
+]

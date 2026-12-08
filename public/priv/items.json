@@ -1,0 +1,19 @@
+{
+  "products": [
+    {
+      "category": "GAZZBAR",
+      "items": [
+        { "name": "GAZZBAR Juicy Peach Ice", "image": "PicData/IMG_6394.jpeg", "soldout": true, "price": 25 },
+        { "name": "GAZZBAR Blueberry Ice", "image": "PicData/IMG_6386.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Blue Razz Ice", "image": "PicData/IMG_6388.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Watermelon Ice", "image": "PicData/IMG_6382.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Strawberry Banana", "image": "PicData/IMG_6387.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Strawberry Kiwi", "image": "PicData/IMG_6384.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Strawberry Mango", "image": "PicData/IMG_6393.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Mexico Mango", "image": "PicData/IMG_6392.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Tropical Rainbow Blast", "image": "PicData/IMG_6383.jpeg", "soldout": false, "price": 25 },
+        { "name": "GAZZBAR Sour Apple Ice", "image": "PicData/IMG_6385.jpeg", "soldout": false, "price": 25 }
+      ]
+    }
+  ]
+}

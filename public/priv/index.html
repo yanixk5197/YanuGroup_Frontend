@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YanuGroup /priv</title>
+  <style>
+    :root {
+      --gradient-start: #7f00ff;
+      --gradient-end: #00bfff;
+      --bg-color: #0e0e1a;
+      --text-color: #ffffff;
+      --button-bg: #1e1e2f;
+      --button-hover: #2e2e4d;
+      --border-radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      display: flex;
+      flex-direction: column;
+    }
+
+    body {
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    header img {
+      width: 80px;
+      height: auto;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      margin: 10px 0 0;
+      background: linear-gradient(45deg, var(--gradient-start), var(--gradient-end));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .xr {
+      flex: 1;
+      display: flex;
+    }
+
+    .xr a {
+      flex: 1;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--button-bg);
+      text-decoration: none;
+      color: var(--text-color);
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: var(--border-radius);
+      transition: background 0.2s;
+    }
+
+    .xr a:hover {
+      background-color: var(--button-hover);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://yanu-group.com/img/logo_yg.07ea3c32.png" alt="YanuGroup Logo" />
+    <h1>YanuGroup /priv</h1>
+  </header>
+
+  <main>
+    <div class="xr">
+      <a href="display.html">Bestellungen 📍</a>
+    </div>
+    <div class="xr">
+      <a href="/priv/self-made">Self Made Pages 👾</a>
+    </div>
+    <div class="xr">
+      <a href="/priv">Priv Stuff 💸</a>
+    </div>
+  </main>
+</body>
+</html>

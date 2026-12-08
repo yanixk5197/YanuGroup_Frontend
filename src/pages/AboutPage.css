@@ -1,0 +1,61 @@
+.page-about .about-container {
+  text-align: left;
+  padding: 25px;
+  font-size: 15px;
+  margin-top: -25px;
+}
+
+.page-about .about-container h1 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.page-about a {
+  color: blueviolet;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.page-about a:hover {
+  color: darkviolet;
+}
+
+.page-about .links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.page-about .links a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(155deg, rgb(0, 0, 255),rgb(132, 0, 255), rgb(255, 0, 255));
+  color: white !important;
+  font-weight: bold;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  margin: 0 8%;
+  transition: all 0.5s ease;
+}
+
+.page-about .links a:hover {
+  box-shadow: 0 6px 10px rgba(0,0,0,0.3);
+  animation: aboutRotateGradient 0.5s forwards;
+}
+
+@keyframes aboutRotateGradient {
+  0% { background: linear-gradient(155deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  10% { background: linear-gradient(169deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  20% { background: linear-gradient(184deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  30% { background: linear-gradient(198deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  40% { background: linear-gradient(213deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  50% { background: linear-gradient(227deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  60% { background: linear-gradient(242deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  70% { background: linear-gradient(256deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  80% { background: linear-gradient(271deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  90% { background: linear-gradient(285deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+  100% { background: linear-gradient(340deg, rgb(0,0,255), rgb(132,0,255), rgb(255,0,255)); }
+}

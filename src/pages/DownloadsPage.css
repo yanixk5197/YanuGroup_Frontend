@@ -1,0 +1,27 @@
+.page-downloads h1 {
+  text-align: center;
+  margin-top: 5%;
+}
+
+.page-downloads .download-list {
+  margin-top: 15px;
+}
+
+.page-downloads .download-list .buttons {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  color: blueviolet;
+  text-decoration: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+  flex-grow: 1;
+  margin-right: 10%;
+  margin-left: 10%;
+  margin-top: 10px;
+}
+
+.page-downloads .download-list a:hover {
+  background-color: rgba(0, 0, 255, 0.5);
+}

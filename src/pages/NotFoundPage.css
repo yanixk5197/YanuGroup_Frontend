@@ -1,0 +1,43 @@
+.page-notfound .xss {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.page-notfound .button a {
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.page-notfound .button {
+  background-color: blueviolet;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  width: 200px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.page-notfound .button:hover {
+  background-color: blue;
+}
+
+.page-notfound .main {
+  text-align: center;
+  margin: 10px 10% 0;
+}
+
+.page-notfound .main p {
+  margin: 5% 5%;
+}
+
+.page-notfound .main h1 {
+  color: blueviolet;
+  font-size: 300%;
+  margin: 5% 5%;
+}

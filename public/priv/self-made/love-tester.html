@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://yanu-group.com/favicon.ico" type="image/x-icon">  
+    <title>YanuGroup - LoveTester</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            margin-top: 5vh;
+            background-color: rgb(180, 0, 180);
+            color: white;
+            font-size: 20px;
+        }
+
+        .middle {
+            display: flex;
+            justify-content: center;
+        }
+
+        .input {
+            background-color: rgb(255, 0, 255);
+            padding: 20px 20px;
+            width: 200px;
+            border-radius: 10px;
+        }
+
+        .input input {
+            border-radius: 5px;
+        }
+
+         img {
+            height: 350px;
+        }
+
+        .herz h1 {
+            margin-top: -225px;
+        }
+
+        button {
+            margin-top: 150px;
+            height: 30px;
+            width: 80px;
+            background-color: rgb(255, 255, 255);
+            border-radius: 5px;
+            color: black;
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Love Tester</h1>
+    <div class="middle">
+        <div class="input">
+            <input type="text" id="name1" placeholder="Name 1">
+            <h1>+</h1>
+            <input type="text" id="name2" placeholder="Name 2">
+        </div>
+    </div>
+    <img src="heart.png">
+    <div class="herz" id="herz">
+        <h1>?%</h1>
+    </div>
+    <button onclick="xr()">Testen</button>
+    <script>
+
+        let num = 0;
+
+        function getRandomNumber(min, max) {
+            return Math.floor(Math.random() * (max - min + 1)) + min;
+        };
+
+        function sleep(ms) {
+            return new Promise(resolve => setTimeout(resolve, ms));
+        };
+
+        async function voll(nume) {
+            while (true) {
+                document.getElementById("herz").innerHTML = "<h1>" + num + "%</h1>";
+                num = num + 1;
+                await sleep(10);
+                if (num >= nume + 1) {
+                    num = 0;
+                    break
+                }
+            };
+        };
+
+        function xr() {
+            let name1 = document.getElementById("name1").value;
+            let name2 = document.getElementById("name2").value;
+            if ((((name2 === "Nina") || (name2 === "nina")) && ((name1 === "yanick") || (name1 === "Yanick"))) || (((name1 === "Nina") || (name1 === "nina")) && ((name2 === "yanick") || (name2 === "Yanick")))) {
+                voll(100);
+            } else {
+                let ezahl = getRandomNumber(1, 100);
+                voll(ezahl);
+            };
+        };
+
+    </script>
+</body>
+</html>
