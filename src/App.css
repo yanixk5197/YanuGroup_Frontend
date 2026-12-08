@@ -191,9 +191,6 @@ footer {
     height: 40px;
 }
 
-footer {
-    z-index: -1;
-}
 
 .GT7gEF {
     display: none;
@@ -275,4 +272,20 @@ input {
     to {
         opacity: 1;
     }
+}
+
+.legal-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.legal-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.legal-links a:hover {
+    color: blueviolet;
 }

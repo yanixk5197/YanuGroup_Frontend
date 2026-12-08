@@ -3,6 +3,7 @@ import { Link } from 'react-router';
 import logo from '@/assets/logo_yg.png';
 import instagramIcon from '@/assets/instagram_ico.png';
 import youtubeIcon from '@/assets/youtube_ico.png';
+import { SOCIAL } from '@/lib/company';
 
 type ModalType = 'search' | 'login' | null;
 
@@ -11,10 +12,10 @@ function SocialLinks() {
     <div className="social-links-container">
       <h1>Folg uns:</h1>
       <div className="social-links">
-        <a href="https://www.instagram.com/yanugroup" target="_blank" rel="noreferrer">
+        <a href={SOCIAL.instagram} target="_blank" rel="noreferrer">
           <img src={instagramIcon} alt="Instagram" />
         </a>
-        <a href="https://www.youtube.com/@yanugroup" target="_blank" rel="noreferrer">
+        <a href={SOCIAL.youtube} target="_blank" rel="noreferrer">
           <img src={youtubeIcon} alt="YouTube" />
         </a>
       </div>
@@ -200,7 +201,14 @@ export default function Layout({ children }: { children: ReactNode }) {
       <SocialLinks />
       <hr />
       <footer>
-        <p>&copy; 2025 YanuGroup. Alle Rechte vorbehalten.</p>
+        <nav className="legal-links" aria-label="Rechtliches">
+          <Link to="/impressum">Impressum</Link>
+          <span>·</span>
+          <Link to="/agb">AGB</Link>
+          <span>·</span>
+          <Link to="/datenschutz">Datenschutz</Link>
+        </nav>
+        <p>&copy; {new Date().getFullYear()} YanuGroup. Alle Rechte vorbehalten.</p>
       </footer>
     </>
   );

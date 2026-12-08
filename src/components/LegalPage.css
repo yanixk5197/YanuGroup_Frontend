@@ -1,0 +1,50 @@
+.page-legal .legal-article {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 25px;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.page-legal h1 {
+  text-align: center;
+  font-size: 24px;
+  margin: 20px 0 30px;
+}
+
+.page-legal .legal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.page-legal h2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.page-legal p + p,
+.page-legal ul {
+  margin-top: 8px;
+}
+
+.page-legal li {
+  margin-left: 20px;
+}
+
+.page-legal a {
+  color: blueviolet;
+  text-decoration: none;
+}
+
+.page-legal a:hover {
+  color: darkviolet;
+}
+
+.page-legal .legal-stand {
+  margin-top: 40px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
